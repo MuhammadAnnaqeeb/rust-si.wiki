@@ -1,0 +1,2 @@
+Hi @nakeep, if you read this, please visit the following thread, yours is the last one of the contributors permissions they need to change the license of the project, thank you:
+https://github.com/oli-obk/rust-si/issues/17#issuecomment-470636514
